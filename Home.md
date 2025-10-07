@@ -1,4 +1,4 @@
-# YOUTUBE INTERFACE OVERVIEW
+# YOUTUBE INTERFACE OVERVIEW FOR STARTERS
  
 This documentation provides information about the YouTube interface, icons, and navigation
 1. At the Top Bar, we have:
