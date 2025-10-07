@@ -1,7 +1,7 @@
 # YOUTUBE INTERFACE OVERVIEW FOR STARTERS
  
 This documentation provides information about the YouTube interface, icons, and navigation
-1. At the Top Bar, we have:
+1. At The Top Bar, we have:
 * YouTube Logo: Click to return to the home page or reload 
 * Search Bar: Input keywords to search for videos, suggestions appear as you type
 * Mic Icon: click to search for videos with your voice
@@ -9,7 +9,7 @@ This documentation provides information about the YouTube interface, icons, and 
 * Notification Icon: Click to view notifications and updates
 * Profile Icon: To manage account settings
 
-2. At the Side Bar Menu, we have:
+2. At The Side Bar Menu, we have:
 * Home: Gives access to recommended videos
 * Shorts: Click to watch short-duration videos
 * Subscription: Watch recommended videos from subscribed channels
