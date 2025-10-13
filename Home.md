@@ -16,7 +16,9 @@ At The Side Bar Menu, we have:
 * 'You tab' to access watch history, liked videos, and playlists
 * 'Downloads tab' to view downloaded videos
 
-The Content Area displays recommended videos, with a list of genres at the top. 
+The Content Area displays recommended videos, with a list of genres at the top.
+![alt](https://github.com/Iyi-Fawas234/YOUTUBE-INTERFACE-OVERVIEW-FOR-STARTERS/blob/main/Screenshot%202025-10-13%20043945-mh%20(1).png)
+ 
  
  
 
