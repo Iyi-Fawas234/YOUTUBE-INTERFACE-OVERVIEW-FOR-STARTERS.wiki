@@ -3,6 +3,7 @@
 This documentation provides information about the YouTube interface, icons, and navigation.
 
 At The Top Bar, we have:
+![alt](https://github.com/Iyi-Fawas234/YOUTUBE-INTERFACE-OVERVIEW-FOR-STARTERS/blob/main/Screenshot%202025-10-13%20043945-mh%20(2).png)
 * 'Search Bar' for searches
 * 'Mic Icon' for voice searches
 * 'Create button' to upload videos, go live, or create a post
