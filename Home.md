@@ -38,7 +38,7 @@ The YouTube video player interface helps you manage how videos are played and al
 * **Auto-play button** - toggle to allow YouTube automatically start the next recommended video
 * **CC or subtitles** - Click to add subtitles or closed captions
 * **Settings** - Click to adjust video quality, subtitle, sleep timer, and audio
-* * Cinema mode - Click to play video in cinema mode
+* **Cinema mode** - Click to play video in cinema mode
 * **Full screen** - click to play video in full  screen
 * **The like, unlike, share, download, and save buttons** - allow you to interact with the videos
 
