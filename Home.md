@@ -6,27 +6,24 @@ This documentation provides the necessary information to get started with the Yo
 
 
 1. **At The Top Bar**, we have:
-
-![alt](https://github.com/Iyi-Fawas234/YOUTUBE-INTERFACE-OVERVIEW-FOR-STARTERS/blob/main/Screenshot%202025-10-13%20043945-mh%20(2).png)
 * **Search Bar** - for searches
 * **Mic Icon** - for voice searches
 * **Create** - to upload videos, go live, or create a post
 * **Notification Icon** - to view notifications and updates
 * **Profile Icon** - to manage account settings
+![alt](https://github.com/Iyi-Fawas234/YOUTUBE-INTERFACE-OVERVIEW-FOR-STARTERS/blob/main/Screenshot%202025-10-13%20043945-mh%20(2).png)
 
 2. **At The Side Bar Menu**, we have:
-
-![alt](https://github.com/Iyi-Fawas234/YOUTUBE-INTERFACE-OVERVIEW-FOR-STARTERS/blob/main/Screenshot%202025-10-13%20043945-mh.png)
 * **Home**
 * **Shorts** to watch short-duration videos
 * **Subscription** - tab to view contents from your subscribed channels
 * **You** - to access watch history, liked videos, and playlists
 * **Downloads** - to view downloaded videos
+![alt](https://github.com/Iyi-Fawas234/YOUTUBE-INTERFACE-OVERVIEW-FOR-STARTERS/blob/main/Screenshot%202025-10-13%20043945-mh.png)
 
 3. **The Content Area** displays recommended videos, with a list of genres at the top.
 * Click on the preferred genre to narrow down suggestions. 
 * Click on the preferred video to open it in the player. 
-
 ![alt](https://github.com/Iyi-Fawas234/YOUTUBE-INTERFACE-OVERVIEW-FOR-STARTERS/blob/main/Screenshot%202025-10-13%20043945-mh%20(1).png)
 
 
